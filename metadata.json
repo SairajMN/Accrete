@@ -1,0 +1,6 @@
+{
+  "name": "ACCRETE",
+  "description": "Interactive 3D zero-G electrostatic space-habitat simulator with WebGPU/TSL compute shaders, organic space coral accretion, and solar flare radiation stress testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
